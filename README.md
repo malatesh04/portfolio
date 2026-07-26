@@ -2,12 +2,6 @@
 
 Welcome to my personal portfolio website! This portfolio showcases my skills, projects, education, and experience as an aspiring **Python Full Stack Developer**.
 
-## 🌐 Live Demo
-
-🔗 https://your-portfolio-link.vercel.app
-
----
-
 ## 📌 About
 
 I am an Electronics and Communication Engineering graduate passionate about software development and continuous learning. I enjoy building responsive web applications, REST APIs, and AI-powered solutions using modern technologies.
