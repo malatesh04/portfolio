@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malatesh B. Negalur — Portfolio</title>
+<meta name="description" content="Portfolio of Malatesh Basavanneppa Negalur — Electronics engineer turned software developer, Bengaluru.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="board-noise" aria-hidden="true"></div>
+
+<!-- ===== NAV ===== -->
+<header class="topbar">
+  <a href="#top" class="logo">MBN<span class="logo-dot">//</span></a>
+  <nav class="pinout" aria-label="Section navigation">
+    <a href="#about" class="pin">ABOUT</a>
+    <a href="#experience" class="pin">WORK</a>
+    <a href="#projects" class="pin">PROJECTS</a>
+    <a href="#education" class="pin">EDUCATION</a>
+    <a href="#skills" class="pin">SKILLS</a>
+    <a href="#contact" class="pin">CONTACT</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ===== SIGNAL SPINE ===== -->
+<div class="spine" aria-hidden="true">
+  <svg class="spine-svg" viewBox="0 0 40 1000" preserveAspectRatio="none">
+    <line x1="20" y1="0" x2="20" y2="1000" class="spine-track"/>
+    <line x1="20" y1="0" x2="20" y2="0" class="spine-fill" id="spineFill"/>
+  </svg>
+  <div class="spine-nodes" id="spineNodes"></div>
+</div>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <svg class="trace-art" viewBox="0 0 800 500" aria-hidden="true">
+      <path d="M0 420 H160 L200 380 H340 L380 340 H800" class="trace-line"/>
+      <path d="M0 120 H120 L160 160 H260 V300 L300 340" class="trace-line trace-line--b"/>
+      <path d="M700 0 V80 L660 120 H520 L480 160 V260" class="trace-line trace-line--c"/>
+      <circle cx="200" cy="380" r="5" class="trace-pad"/>
+      <circle cx="380" cy="340" r="5" class="trace-pad"/>
+      <circle cx="160" cy="160" r="5" class="trace-pad"/>
+      <circle cx="480" cy="160" r="5" class="trace-pad"/>
+    </svg>
+
+    <!-- <p class="eyebrow">SIG.HELLO — BENGALURU, IN</p> -->
+    <h1 class="hero-title">Malatesh Basavanneppa Negalur</h1>
+    <p class="hero-role">Software Engineer | Building Ideas Into Reliable Software</p>
+    <p class="hero-desc">I am an Electronics and Communication Engineering graduate aspiring to 
+        become a Software Engineer. Passionate about building reliable applications, solving 
+        real-world problems, and continuously learning modern technologies to create meaningful 
+        software.</p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">View projects</a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <!-- <p class="tag">SIG.ABOUT</p> -->
+    <h2 class="section-title">Summary</h2>
+    <p class="lede">I believe software is not just about writing code—it's about creating solutions that make a difference. As an aspiring Software Engineer, I am passionate about building scalable, user-focused applications, solving real-world challenges, and continuously learning to deliver impactful technology.</p>
+    <!-- <div class="lang-row">
+      <div class="lang-chip"><span class="lang-name">English</span><span class="lang-level"></span></div>
+      <div class="lang-chip"><span class="lang-name">Kannada</span><span class="lang-level"></span></div>
+      <div class="lang-chip"><span class="lang-name">Hindi</span><span class="lang-level"></span></div>
+    </div> -->
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="section" id="experience">
+    <!-- <p class="tag">SIG.WORK</p> -->
+    <h2 class="section-title">Experience</h2>
+    <article class="ic-card">
+      <div class="ic-pins" aria-hidden="true"></div>
+      <div class="ic-body">
+        <div class="ic-head">
+          <div>
+            <h3 class="ic-title">Software Development Intern</h3>
+            <p class="ic-sub">Kodnest Technologies — Bengaluru, Karnataka</p>
+          </div>
+          <span class="ic-date">Feb 2026 — Present</span>
+        </div>
+        <p class="ic-text">Picked up practical Python, Django, HTML, CSS, JavaScript, React.js and SQL skills
+          while contributing to real-world projects under industry professionals — my first hands-on
+          look at how software actually works.</p>
+        <div class="ic-tags">
+          <span class="chip">Python</span><span class="chip">Django</span><span class="chip">HTML</span>
+          <span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">React.js</span><span class="chip">SQL</span><span class="chip">Git & GitHub</span><span class="chip">Deployment</span><span class="chip">Hosting</span>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects">
+    <!-- <p class="tag">SIG.PROJECTS</p> -->
+    <h2 class="section-title">Projects</h2>
+    <div class="project-grid">
+
+      <article class="proj-card">
+        <!-- <p class="proj-kind">Web App · UI/UX</p> -->
+        <h3 class="proj-title">Meal Mate (Food Ordering App)</h3>
+        <p class="proj-desc">A full-stack food ordering web application where users can browse restaurants, search dishes, add items to the cart, place orders, and manage their profiles. Built with a responsive UI and secure backend using Django.</p>
+        <div class="proj-tags"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">Python</span><span class="chip">Django</span><span class="chip">SQLite</span><span class="chip">Git & GitHub</span>
+        </span></div>
+      </article>
+
+      <article class="proj-card">
+        <!-- <p class="proj-kind">Web App · Full-Stack</p> -->
+        <h3 class="proj-title">Learnifyx (Learning Management System)</h3>
+        <p class="proj-desc">A Learning Management System that allows students to enroll in courses, watch video lessons, complete quizzes, download certificates, and track learning progress. Admins can manage courses, users, and study materials.</p>
+        <div class="proj-tags"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">React.js</span><span class="chip">Tailwind CSS</span><span class="chip">Git & GitHub</span><span class="chip">Vercel</span><span class="chip">Neon Console</span>
+        </span></div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section" id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="edu-timeline">
+
+      <div class="edu-item">
+        <div class="edu-marker"><span class="edu-dot"></span></div>
+        <div class="edu-card">
+          <div class="edu-card-top">
+            <span class="edu-year-badge">2026</span>
+            <span class="edu-score-badge">CGPA: 8.57/10</span>
+          </div>
+          <h3 class="edu-degree">B.E. in Electronics and Communication Engineering (ECE)</h3>
+          <p class="edu-school">Tontadarya College of Engineering</p>
+          <p class="edu-location">Gadag</p>
+        </div>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-marker"><span class="edu-dot"></span></div>
+        <div class="edu-card">
+          <div class="edu-card-top">
+            <span class="edu-year-badge">2022</span>
+            <span class="edu-score-badge">76.5%</span>
+          </div>
+          <h3 class="edu-degree">Pre-University Course (Science)</h3>
+          <p class="edu-school">Sri Siddaganga PU College</p>
+          <p class="edu-location">Davanagere</p>
+        </div>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-marker"><span class="edu-dot"></span></div>
+        <div class="edu-card">
+          <div class="edu-card-top">
+            <span class="edu-year-badge">2020</span>
+            <span class="edu-score-badge">78.88%</span>
+          </div>
+          <h3 class="edu-degree">SSLC</h3>
+          <p class="edu-school">Karnataka Public School</p>
+          <p class="edu-location">Karjagi, Haveri</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section" id="skills">
+    <h2 class="section-title">Skills</h2>
+    <!-- <p class="skills-hint">A quick overview of the tools and technologies I work with.</p> -->
+    <div class="skills-grid">
+
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Programming Languages</h3>
+        <div class="skill-chips">
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/python/E3A868" alt="" class="skill-chip-icon" loading="lazy">Python</span>
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/javascript/E3A868" alt="" class="skill-chip-icon" loading="lazy">JavaScript</span>
+          <span class="skill-chip">SQL</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Frontend</h3>
+        <div class="skill-chips">
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/html5/E3A868" alt="" class="skill-chip-icon" loading="lazy">HTML5</span>
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/css3/E3A868" alt="" class="skill-chip-icon" loading="lazy">CSS3</span>
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/react/E3A868" alt="" class="skill-chip-icon" loading="lazy">React.js</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Backend</h3>
+        <div class="skill-chips">
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/django/E3A868" alt="" class="skill-chip-icon" loading="lazy">Django</span>
+          <span class="skill-chip">REST API</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Databases</h3>
+        <div class="skill-chips">
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/mysql/E3A868" alt="" class="skill-chip-icon" loading="lazy">MySQL</span>
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/oracle/E3A868" alt="" class="skill-chip-icon" loading="lazy">Oracle Database</span>
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/firebase/E3A868" alt="" class="skill-chip-icon" loading="lazy">Firebase</span>
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/supabase/E3A868" alt="" class="skill-chip-icon" loading="lazy">Supabase</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3 class="skill-cat-title">AI &amp; Generative AI</h3>
+        <div class="skill-chips">
+          <span class="skill-chip">Prompt Engineering</span>
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/huggingface/E3A868" alt="" class="skill-chip-icon" loading="lazy">Hugging Face</span>
+          <span class="skill-chip">AI Chatbots</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Tools &amp; Platforms</h3>
+        <div class="skill-chips">
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/git/E3A868" alt="" class="skill-chip-icon" loading="lazy">Git</span>
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/github/E3A868" alt="" class="skill-chip-icon" loading="lazy">GitHub</span>
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/visualstudiocode/E3A868" alt="" class="skill-chip-icon" loading="lazy">VS Code</span>
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/vercel/E3A868" alt="" class="skill-chip-icon" loading="lazy">Vercel</span>
+          <span class="skill-chip"><img src="https://cdn.simpleicons.org/netlify/E3A868" alt="" class="skill-chip-icon" loading="lazy">Netlify</span>
+          <span class="skill-chip">Aiven Console</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section section--contact" id="contact">
+    <!-- <p class="tag">SIG.CONTACT</p> -->
+    <h2 class="section-title">Let's connect</h2>
+    <!-- <p class="lede">Open to fresher software development roles — Python and Django in particular —
+      based in or around Bengaluru.</p> -->
+    <div class="contact-grid">
+      <a href="mailto:malateshbn178@gmail.com" class="contact-card">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">malateshbn178@gmail.com</span>
+      </a>
+      <a href="tel:+917676115923" class="contact-card">
+        <span class="contact-label">Phone</span>
+        <span class="contact-value">+91 76761 15923</span>
+      </a>
+      <div class="contact-card contact-card--static">
+        <span class="contact-label">Location</span>
+        <span class="contact-value">Bengaluru, Karnataka, India</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <!-- <p>Built with ❤️ by Malatesh Basavanneppa Negalur © 2026 • All rights reserved.</p> -->
+  <p>Thanks for visiting my portfolio❤️. Let's build something amazing together.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
